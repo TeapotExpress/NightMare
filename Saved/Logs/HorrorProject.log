@@ -11367,3 +11367,147 @@ FPackageName: Unable to identify a valid mount point associated with skipped pac
 [2026.11.29-14.24.49:437][978]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10203.275391
 [2026.11.29-14.24.50:438][981]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.11.29-14.24.50:438][981]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10203.942383, Update Interval: 326.721405
+[2026.11.29-14.25.40:324][316]LogSlate: Window 'Wyniki dla zapytania „dungeon“ | Szukaj | Fab' being destroyed
+[2026.11.29-14.25.40:330][316]LogSlate: Window 'Wyniki dla zapytania „dungeon“ | Szukaj | Fab' being destroyed
+[2026.11.29-14.25.41:826][476]LogWebBrowser: Deleting browser for Url=https://www.fab.com/plugins/ue5/search?q=dungeon&is_free=1.
+[2026.11.29-14.25.43:066][608]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2026.11.29-14.25.43:080][608]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.29-14.25.43:136][608]LogFileHelpers: Saving Package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0
+[2026.11.29-14.25.43:136][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0] ([1] browsable assets)...
+[2026.11.29-14.25.43:136][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0]
+[2026.11.29-14.25.43:240][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0
+[2026.11.29-14.25.43:240][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/rusted_medieval_key_texture_025B62A894F8E5334C174BE8E464BD83B.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0.uasset'
+[2026.11.29-14.25.43:242][608]LogFileHelpers: Saving Package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1
+[2026.11.29-14.25.43:242][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1] ([1] browsable assets)...
+[2026.11.29-14.25.43:242][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1]
+[2026.11.29-14.25.43:320][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1
+[2026.11.29-14.25.43:320][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/rusted_medieval_key_texture_18319AAB740AE81D8B1E7A2A2384EE354.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1.uasset'
+[2026.11.29-14.25.43:320][608]LogFileHelpers: Saving Package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2
+[2026.11.29-14.25.43:320][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2] ([1] browsable assets)...
+[2026.11.29-14.25.43:320][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2]
+[2026.11.29-14.25.43:412][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2
+[2026.11.29-14.25.43:412][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/rusted_medieval_key_texture_2D233B83742A531FC0E38ED9D134AD785.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2.uasset'
+[2026.11.29-14.25.43:413][608]LogFileHelpers: Saving Package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material
+[2026.11.29-14.25.43:413][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material] ([1] browsable assets)...
+[2026.11.29-14.25.43:413][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material]
+[2026.11.29-14.25.43:416][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material
+[2026.11.29-14.25.43:416][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/materialB797D7E548F84B42634C568A5AD6C5C5.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material.uasset'
+[2026.11.29-14.25.43:416][608]LogFileHelpers: Saving Package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key
+[2026.11.29-14.25.43:417][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key] ([1] browsable assets)...
+[2026.11.29-14.25.43:417][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key]
+[2026.11.29-14.25.43:423][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key
+[2026.11.29-14.25.43:423][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/rusted_medieval_key63747F3241D70239CBCCBB83816E3E30.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key.uasset'
+[2026.11.29-14.25.43:423][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Base_color
+[2026.11.29-14.25.43:423][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Base_color] ([1] browsable assets)...
+[2026.11.29-14.25.43:424][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Base_color]
+[2026.11.29-14.25.43:424][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/RustKey_Base_color" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Base_color.uasset" SILENT=true
+[2026.11.29-14.25.43:448][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Base_color
+[2026.11.29-14.25.43:448][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_Base_colorA57A74034258E5CD11ABC8961B997458.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Base_color.uasset'
+[2026.11.29-14.25.43:448][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Height
+[2026.11.29-14.25.43:450][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Height] ([1] browsable assets)...
+[2026.11.29-14.25.43:450][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Height]
+[2026.11.29-14.25.43:450][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/RustKey_Height" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Height.uasset" SILENT=true
+[2026.11.29-14.25.43:461][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Height
+[2026.11.29-14.25.43:461][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_HeightB5C7D27949AD893A3A1803AAB2B47121.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Height.uasset'
+[2026.11.29-14.25.43:462][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Metallic
+[2026.11.29-14.25.43:462][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Metallic] ([1] browsable assets)...
+[2026.11.29-14.25.43:462][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Metallic]
+[2026.11.29-14.25.43:462][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/RustKey_Metallic" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Metallic.uasset" SILENT=true
+[2026.11.29-14.25.43:471][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Metallic
+[2026.11.29-14.25.43:471][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_Metallic966F4AD44E030896141CDCAEFCFD63C0.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Metallic.uasset'
+[2026.11.29-14.25.43:473][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Mixed_AO
+[2026.11.29-14.25.43:473][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Mixed_AO] ([1] browsable assets)...
+[2026.11.29-14.25.43:473][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Mixed_AO]
+[2026.11.29-14.25.43:473][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/RustKey_Mixed_AO" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Mixed_AO.uasset" SILENT=true
+[2026.11.29-14.25.43:481][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Mixed_AO
+[2026.11.29-14.25.43:481][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_Mixed_AOB6F4370449D413ABF025789C16588A1F.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Mixed_AO.uasset'
+[2026.11.29-14.25.43:482][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Normal_DirectX
+[2026.11.29-14.25.43:482][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Normal_DirectX] ([1] browsable assets)...
+[2026.11.29-14.25.43:482][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Normal_DirectX]
+[2026.11.29-14.25.43:515][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Normal_DirectX
+[2026.11.29-14.25.43:515][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_Normal_DirectX7616D0B24C25DA1396A98D8A37038AE6.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Normal_DirectX.uasset'
+[2026.11.29-14.25.43:516][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/RustKey_Roughness
+[2026.11.29-14.25.43:516][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/RustKey_Roughness] ([1] browsable assets)...
+[2026.11.29-14.25.43:516][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/RustKey_Roughness]
+[2026.11.29-14.25.43:516][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/RustKey_Roughness" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Roughness.uasset" SILENT=true
+[2026.11.29-14.25.43:525][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/RustKey_Roughness
+[2026.11.29-14.25.43:525][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/RustKey_Roughness4A6A9134442676FF0519929FBBEF43F5.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/RustKey_Roughness.uasset'
+[2026.11.29-14.25.43:525][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/phong2
+[2026.11.29-14.25.43:525][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/phong2] ([1] browsable assets)...
+[2026.11.29-14.25.43:525][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/phong2]
+[2026.11.29-14.25.43:525][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/phong2" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/phong2.uasset" SILENT=true
+[2026.11.29-14.25.43:527][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/phong2
+[2026.11.29-14.25.43:527][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/phong2322C86854EF5DBF5B3C98C834C299779.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/phong2.uasset'
+[2026.11.29-14.25.43:528][608]LogFileHelpers: Saving Package: /Game/Fab/Rusty_Key/key_low
+[2026.11.29-14.25.43:528][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Rusty_Key/key_low] ([1] browsable assets)...
+[2026.11.29-14.25.43:528][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Rusty_Key/key_low]
+[2026.11.29-14.25.43:528][608]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Fab/Rusty_Key/key_low" FILE="../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/key_low.uasset" SILENT=true
+[2026.11.29-14.25.43:532][608]LogSavePackage: Moving output files for package: /Game/Fab/Rusty_Key/key_low
+[2026.11.29-14.25.43:532][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/key_lowA2306A9C43159D90CAD9C395CB7EBEF0.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Rusty_Key/key_low.uasset'
+[2026.11.29-14.25.43:532][608]LogFileHelpers: Saving Package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B
+[2026.11.29-14.25.43:532][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B] ([1] browsable assets)...
+[2026.11.29-14.25.43:532][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B]
+[2026.11.29-14.25.43:564][608]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B
+[2026.11.29-14.25.43:564][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/T_xi2gedj_2k_B116C06834200E0F055A741BC4025F24A.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B.uasset'
+[2026.11.29-14.25.43:565][608]LogFileHelpers: Saving Package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N
+[2026.11.29-14.25.43:565][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N] ([1] browsable assets)...
+[2026.11.29-14.25.43:565][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N]
+[2026.11.29-14.25.43:593][608]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N
+[2026.11.29-14.25.43:593][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/T_xi2gedj_2k_NAAF50C6B4DE4864F94F5AFAB461D36DD.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N.uasset'
+[2026.11.29-14.25.43:594][608]LogFileHelpers: Saving Package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM
+[2026.11.29-14.25.43:594][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM] ([1] browsable assets)...
+[2026.11.29-14.25.43:594][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM]
+[2026.11.29-14.25.43:622][608]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM
+[2026.11.29-14.25.43:622][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/T_xi2gedj_2k_ORMAC67FD524D99EA0DADB0858FD26D27F5.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM.uasset'
+[2026.11.29-14.25.43:623][608]LogFileHelpers: Saving Package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj
+[2026.11.29-14.25.43:623][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj] ([1] browsable assets)...
+[2026.11.29-14.25.43:623][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj]
+[2026.11.29-14.25.43:625][608]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj
+[2026.11.29-14.25.43:625][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/MI_xi2gedj750F4CCF4944F5C87A1329B70485A51A.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj.uasset'
+[2026.11.29-14.25.43:625][608]LogFileHelpers: Saving Package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2
+[2026.11.29-14.25.43:625][608]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2] ([1] browsable assets)...
+[2026.11.29-14.25.43:625][608]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2]
+[2026.11.29-14.25.43:629][608]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2
+[2026.11.29-14.25.43:629][608]LogSavePackage: Moving '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/SM_xi2gedj_tier_2985CD41043EB3D0C129BE88E488D9FB3.tmp' to '../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Content/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2.uasset'
+[2026.11.29-14.25.43:636][608]LogFileHelpers: InternalPromptForCheckoutAndSave took 555.068 ms (total: 26.4 sec)
+[2026.11.29-14.25.43:687][608]LogContentValidation: Enabled validators:
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.29-14.25.43:687][608]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.29-14.25.43:687][608]LogContentValidation: Display: Starting to validate 18 assets (0 associated objects such as actors)
+[2026.11.29-14.25.43:687][608]LogContentValidation: Dodatkowe zasoby dodane do weryfikacji przez 0 weryfikatorów:
+[2026.11.29-14.25.43:688][608]AssetCheck: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_0 Weryfikowanie zasobu
+[2026.11.29-14.25.43:688][608]AssetCheck: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_1 Weryfikowanie zasobu
+[2026.11.29-14.25.43:688][608]AssetCheck: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Textures/rusted_medieval_key_texture_2 Weryfikowanie zasobu
+[2026.11.29-14.25.43:688][608]AssetCheck: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/Materials/material Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusted_Medieval_Key/rusted_medieval_key/StaticMeshes/rusted_medieval_key Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Base_color Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Height Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Metallic Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Mixed_AO Weryfikowanie zasobu
+[2026.11.29-14.25.43:692][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Normal_DirectX Weryfikowanie zasobu
+[2026.11.29-14.25.43:693][608]AssetCheck: /Game/Fab/Rusty_Key/RustKey_Roughness Weryfikowanie zasobu
+[2026.11.29-14.25.43:693][608]AssetCheck: /Game/Fab/Rusty_Key/phong2 Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Rusty_Key/key_low Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_B Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_N Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Textures/T_xi2gedj_2k_ORM Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/Materials/MI_xi2gedj Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]AssetCheck: /Game/Fab/Megascans/3D/Historic_Medieval_Farm_Key_Metal_xi2gedj/Medium/SM_xi2gedj_tier_2/StaticMeshes/SM_xi2gedj_tier_2 Weryfikowanie zasobu
+[2026.11.29-14.25.43:695][608]LogContentValidation: Liczba zweryfikowanych zasobów dla 9 weryfikatorów:
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 18
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.29-14.25.43:695][608]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.29-14.25.43:718][608]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jfracko8/Desktop/NightMare/NightMare 5.8/Saved/SourceControl/UncontrolledChangelists.json
